@@ -1,0 +1,3 @@
+## SD Card
+
+If a non-16G SD card is used, or if the user simply wants a smaller image, `TEGRAFLASH_SDCARD_SIZE` can be set to a different value. Note, the corresponding `flash.xml` file at https://github.com/mendersoftware/meta-mender-community/tree/dunfell/meta-mender-tegra/recipes-bsp/tegra-binaries/mender-custom-flash-layout based on your machine type, will also need to be customized in your layer. You can refer to this issue https://github.com/OE4T/meta-tegra/issues/453 for history and more details.
