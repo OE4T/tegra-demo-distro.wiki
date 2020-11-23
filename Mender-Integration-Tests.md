@@ -1,5 +1,6 @@
 # Mender Standalone Install
-These tests are supported after https://github.com/BoulderAI/meta-mender-community/pull/1
+These tests are only supported after https://github.com/BoulderAI/meta-mender-community/pull/1 (not yet merged)
+
 For more information about standalone mode, see [the Mender Documentation](https://docs.mender.io/artifact-creation/standalone-deployment)
 You can speed up testing and deployment for local installs using a http server on your build system.  For instance:
 ```
