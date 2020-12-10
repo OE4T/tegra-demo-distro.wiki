@@ -3,6 +3,6 @@ supported in meta-tegra is also supported in tegra-demo-distro.  See [the meta-t
 
 # Currently Maintained Branches
 Each branch listed below matches the setup of [meta-tegra master branch](https://github.com/OE4T/meta-tegra/wiki/Which-branch-should-I-use%3F), so refer to these branch descriptions for deatils.
-* master - never stable  You probably don't want to use this one unless you know you want to work on the bleeding edge.
-* gatesgarth - `tegrademo-mender` support is not yet complete on this branch.  Use this branch for experimental Nano-2GB support.
-* dunfell-l4t-r32.4.3 - Current stable branch with support for all platforms other than Nano-2GB
+* master - never stable.  You probably don't want to use this one unless you know you want to work on the bleeding edge.
+* gatesgarth - `tegrademo-mender` support is not yet complete or fully tested on this branch.  Use this branch for experimental Nano-2GB support.
+* dunfell-l4t-r32.4.3 - Current stable branch with support for all platforms with the exception of Nano-2GB.
