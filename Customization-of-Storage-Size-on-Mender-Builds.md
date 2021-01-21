@@ -1,6 +1,6 @@
 ## General Consideration for storage size customization  
   
-Stick changing the size for Jetson-Nano to even multiples of 1MiB and not any arbitrary number. See https://github.com/OE4T/tegra-demo-distro/issues/37  
+Use even multiples of 1MiB to avoid issues with bootloader support for partition locations. See https://github.com/OE4T/tegra-demo-distro/issues/37  
 
 ## SD Card
 
