@@ -1,5 +1,11 @@
 ## General Consideration for storage size customization  
-  
+
+One way to control root partition size independent of mender settings is to use the `ROOTFSPART_SIZE` variable with machine overrides matching the machine in use.  For instance:
+
+```
+ROOTFSPART_SIZE_jetson-tx2 = "4294967296"
+```
+
 Use even multiples of 1MiB to avoid issues with bootloader support for partition locations. See https://github.com/OE4T/tegra-demo-distro/issues/37  
 
 ## SD Card
