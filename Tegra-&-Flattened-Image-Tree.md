@@ -49,7 +49,7 @@ UBOOT_SIGN_ENABLE = "1"
 
 ## build
 
-* All ready now, let's start the build
+* All is ready now, let's start the build
 
 ```
 $ bitbake demo-image-base 
