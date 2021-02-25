@@ -47,7 +47,9 @@ UBOOT_MKIMAGE_DTCOPTS = "-I dts -O dtb -p 2000"
 UBOOT_SIGN_ENABLE = "1"
 ```
 
-## Start the build
+## build
+
+* All ready now, let's start the build
 
 ```
 $ bitbake demo-image-base 
