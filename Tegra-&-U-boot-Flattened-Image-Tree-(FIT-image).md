@@ -1,5 +1,3 @@
-# Tegra - U-Boot FIT image
-
 This wiki page contains instructions to demonstrate the FIT image usage in Jetson's Platform (`Nanos`, `TX2`).
 
 Please use our stable branch **dunfell-l4t-r32.4.3** that have the complete feature for Jetson's platform that support `u-boot`. 
