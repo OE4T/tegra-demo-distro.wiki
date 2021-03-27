@@ -1,4 +1,4 @@
-This wiki page contains instructions to demonstrate the FIT image usage in Jetson's Platform (`Nanos`, `TX2`).
+This wiki page contains instructions to demonstrate the [u-boot FIT image](https://github.com/u-boot/u-boot/blob/master/doc/uImage.FIT/howto.txt) for [verified boot](https://github.com/u-boot/u-boot/blob/master/doc/uImage.FIT/verified-boot.txt) in Jetson's Platform (`Nanos`, `TX2`).
 
 Please use our stable branch **dunfell-l4t-r32.4.3** that have the complete feature for Jetson's platform that support `u-boot`. 
 
