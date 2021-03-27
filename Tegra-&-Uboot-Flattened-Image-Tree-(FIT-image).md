@@ -55,7 +55,7 @@ $ bitbake demo-image-base
 
 **Note:**  The FIT-image is supported only for `tegrademo` distro, it will be available soon for the `tegrademo-mender`
 
-# Consol output 
+# Console output 
 
 ## Unsigned FIT image
 
