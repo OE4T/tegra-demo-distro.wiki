@@ -21,8 +21,6 @@ Please use our stable branch **dunfell-l4t-r32.4.3** that have the complete feat
 $ git clone https://github.com/OE4T/tegra-demo-distro.git -b dunfell-l4t-r32.4.3
 $ cd tegra-demo-distro
 $ git submodule update --init --recursive
-$ unset NVIDIA_DEVNET_MIRROR
-$ export NVIDIA_DEVNET_MIRROR="/PATH/TO/JETPACK_4.4/nvidia/sdkm_downloads"
 $ . ./setup-env --machine jetson-nano-emmc-cot --distro tegrademo build_jetson_nano
 ``` 
 
