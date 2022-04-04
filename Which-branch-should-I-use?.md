@@ -5,9 +5,10 @@ supported in meta-tegra is also supported in tegra-demo-distro.  See [the meta-t
 Each branch listed below matches the setup of [meta-tegra master branch](https://github.com/OE4T/meta-tegra/wiki/Which-branch-should-I-use%3F), so refer to these branch descriptions for details about L4T versions and MACHINE types supported.
 
 * **master** - never stable.  You probably don't want to use this one unless you know you want to work on the bleeding edge.
-* **dunfell** - Current stable branch with support for all platforms supported in L4T R32.6.1.
-* **dunfell-l4t-r32.4.3** - Current stable branch with support for all platforms supported in L4T R32.4.3.
+* **dunfell** - Current stable branch with support for all platforms supported in L4T R32.7.1.
+* **dunfell-l4t-r32.6.1** - Current stable branch with support for all platforms supported in L4T R32.6.1.
 * **dunfell-l4t-r32.5.0** - Current stable branch with support for all platforms supported in L4T R32.5.x.
+* **dunfell-l4t-r32.4.3** - Current stable branch with support for all platforms supported in L4T R32.4.3.
 * **honister** - Has support for all platforms supported in L4T R32.6.1.
 
 # Deprecated branches
