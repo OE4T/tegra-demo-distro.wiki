@@ -45,7 +45,7 @@ MAINTAINER = "Test User <test@oe4t>"
 TARGET_VENDOR = "-oe4t"
 ```
 
-`conf/template-my-layer/local.conf.sample` - This file will be used to create a `conf/local.conf` for your build directory. Hence, make sure you tweak the settings in this file. Review [local.conf.sample](https://github.com/OE4T/tegra-demo-distro/blob/master/layers/meta-tegrademo/conf/template-tegrademo/local.conf.sample) for creating your own template. 
+`conf/template-my-layer/local.conf.sample` - This file will be used to create a `conf/local.conf` for your build directory. Hence, make sure you tweak the settings in this file. Review [local.conf.sample](https://github.com/OE4T/tegra-demo-distro/blob/master/layers/meta-tegrademo/conf/templates/tegrademo/local.conf.sample) for creating your own template. 
 
 Ex. You might want to disable `debug-tweaks` for production setup. You will need to change `EXTRA_IMAGE_FEATURES ?= "debug-tweaks"` to `EXTRA_IMAGE_FEATURES ?= ""` in your `local.conf.sample` file.
 
