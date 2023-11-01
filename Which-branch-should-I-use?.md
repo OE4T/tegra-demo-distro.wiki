@@ -10,12 +10,12 @@ Each branch listed below matches the setup of [meta-tegra master branch](https:/
 * **nanbield** - Current short-term stable branch with support for all platforms supported in L4T R35.4.1.
 * **kirkstone** - Current stable (LTS) branch with support for all platforms supported in L4T R35.4.1.
 * **kirkstone-l4t-r32.7.x** - Current stable (LTS) branch with support for all platforms supported in L4T R32.7.4.
-* **dunfell** - Current stable (LTS) branch with support for all platforms supported in L4T R32.7.4.
 
 # Deprecated branches
 The following branches are not recommended for new projects, and receive updates less frequently.
 
 * **mickledore** - Current short-term stable branch with support for all platforms supported in L4T R35.4.1.
+* **dunfell** - Current stable (LTS) branch with support for all platforms supported in L4T R32.7.4.
 
 # Retired branches
 The following branches are not recommended for new projects, and are no longer maintained.
