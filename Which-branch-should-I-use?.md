@@ -6,9 +6,9 @@ Last update: 16 Dec 2023
 # Currently Maintained Branches
 Each branch listed below matches the setup of [meta-tegra master branch](https://github.com/OE4T/meta-tegra/wiki/Which-branch-should-I-use%3F), so refer to these branch descriptions for details about L4T versions and MACHINE types supported.
 
-* **master** - never stable.  You probably don't want to use this one unless you know you want to work on the bleeding edge. L4T R35.4.1.
+* **master** - never stable.  You probably don't want to use this one unless you know you want to work on the bleeding edge. L4T R35.5.0.
 * **nanbield** - Current short-term stable branch with support for all platforms supported in L4T R35.4.1.
-* **kirkstone** - Current stable (LTS) branch with support for all platforms supported in L4T R35.4.1.
+* **kirkstone** - Current stable (LTS) branch with support for all platforms supported in L4T R35.5.0.
 * **kirkstone-l4t-r32.7.x** - Current stable (LTS) branch with support for all platforms supported in L4T R32.7.4.
 
 # Work in Progress
