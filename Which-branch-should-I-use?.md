@@ -1,13 +1,13 @@
 The tegra-demo-distro branch setup generally mirrors branches from https://github.com/OE4T/meta-tegra, however not every branch
 supported in meta-tegra is also supported in tegra-demo-distro.  See [the meta-tegra wiki](https://github.com/OE4T/meta-tegra/wiki/Which-branch-should-I-use%3F) for information about which branches are supported. See also the [Yocto Project Releases](https://wiki.yoctoproject.org/wiki/Releases) wiki page for information about the core branches we are tracking.
 
-Last update: 16 Dec 2023
+Last update: 21 Apr 2024
 
 # Currently Maintained Branches
 Each branch listed below matches the setup of [meta-tegra master branch](https://github.com/OE4T/meta-tegra/wiki/Which-branch-should-I-use%3F), so refer to these branch descriptions for details about L4T versions and MACHINE types supported.
 
 * **master** - never stable.  You probably don't want to use this one unless you know you want to work on the bleeding edge. L4T R35.5.0.
-* **nanbield** - Current short-term stable branch with support for all platforms supported in L4T R35.4.1.
+* **scarthgap** - Upcoming stable (LTS) branch with support for all platforms supported in L4T R35.5.0.
 * **kirkstone** - Current stable (LTS) branch with support for all platforms supported in L4T R35.5.0.
 * **kirkstone-l4t-r32.7.x** - Current stable (LTS) branch with support for all platforms supported in L4T R32.7.4.
 
@@ -18,12 +18,13 @@ By definition, works in progress are not stable, and should not be used for prod
 # Deprecated branches
 The following branches are not recommended for new projects, and receive updates less frequently.
 
-* **mickledore** - Current short-term stable branch with support for all platforms supported in L4T R35.4.1.
+* **nanbield** - Current short-term stable branch with support for all platforms supported in L4T R35.4.1.
 * **dunfell** - Current stable (LTS) branch with support for all platforms supported in L4T R32.7.4.
 
 # Retired branches
 The following branches are not recommended for new projects, and are no longer maintained.
 
+* **mickledore** - Current short-term stable branch with support for all platforms supported in L4T R35.4.1.
 * **langdale** - Has support for all platforms supported in L4T R35.2.1.
 * **gatesgarth** - Has support for all platforms supported in L4T R32.4.4.
 * **hardknott** - Has support for all platforms supported in L4T R32.5.x.
