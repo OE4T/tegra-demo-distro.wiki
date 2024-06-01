@@ -14,22 +14,21 @@ Each branch listed below matches the setup of [meta-tegra master branch](https:/
 
 # Work in Progress
 By definition, works in progress are not stable, and should not be used for production builds.
-* **wip-l4t-r32.6.0-dp** - L4T R36.2/JetPack 6 Developer Preview
 
 # Deprecated branches
 The following branches are not recommended for new projects, and receive updates less frequently.
-
-* **nanbield** - Current short-term stable branch with support for all platforms supported in L4T R35.4.1.
-* **dunfell** - Current stable (LTS) branch with support for all platforms supported in L4T R32.7.4.
+* (none as of 01 June 2024)
 
 # Retired branches
 The following branches are not recommended for new projects, and are no longer maintained.
 
-* **mickledore** - Current short-term stable branch with support for all platforms supported in L4T R35.4.1.
+* **nanbield** - Has support for all platforms supported in L4T R35.4.1.
+* **mickledore** - Has support for all platforms supported in L4T R35.4.1.
 * **langdale** - Has support for all platforms supported in L4T R35.2.1.
 * **gatesgarth** - Has support for all platforms supported in L4T R32.4.4.
 * **hardknott** - Has support for all platforms supported in L4T R32.5.x.
 * **honister** - Has support for all platforms supported in L4T R32.6.1.
-* **dunfell-l4t-r32.6.1** - Current stable branch (LTS) with support for all platforms supported in L4T R32.6.1.
-* **dunfell-l4t-r32.5.0** - Current stable branch with support for all platforms supported in L4T R32.5.x.
-* **dunfell-l4t-r32.4.3** - Current stable branch with support for all platforms supported in L4T R32.4.3.
+* **dunfell-l4t-r32.6.1** - Former stable branch (LTS) with support for all platforms supported in L4T R32.6.1.
+* **dunfell-l4t-r32.5.0** - Former stable branch with support for all platforms supported in L4T R32.5.x.
+* **dunfell-l4t-r32.4.3** - Former stable branch with support for all platforms supported in L4T R32.4.3.
+* **dunfell** - Former stable (LTS) branch with support for all platforms supported in L4T R32.7.4.
