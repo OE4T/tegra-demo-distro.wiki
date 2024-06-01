@@ -13,7 +13,7 @@ Each branch listed below matches the setup of [meta-tegra master branch](https:/
 * **kirkstone-l4t-r32.7.x** - Current stable (LTS) branch with support for all platforms supported in L4T R32.7.4.
 
 # Work in Progress
-By definition, works in progress are not stable, and should not be used for production builds.
+Branches beginning with `wip-` are works in progress and are not stable. They should not be used for production builds.
 
 # Deprecated branches
 The following branches are not recommended for new projects, and receive updates less frequently.
