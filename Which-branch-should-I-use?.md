@@ -6,7 +6,7 @@ Last update: 09 Aug 2025
 # Currently Maintained Branches
 Each branch listed below matches the setup of [meta-tegra master branch](https://github.com/OE4T/meta-tegra/wiki/Which-branch-should-I-use%3F), so refer to these branch descriptions for details about L4T versions and MACHINE types supported.
 
-* **master** - never stable.  You probably don't want to use this one unless you know you want to work on the bleeding edge. L4T R36.4.4.
+* **master** - never stable.  You probably don't want to use this one unless you know you want to work on the bleeding edge. L4T R36.4.4, but using the linux-yocto kernel instead of the default kernel that comes with L4T.
 * **walnascar** - Current stable (non-LTS) branch. L4T R36.4.3.
 * **scarthgap** - Current stable (LTS) branch with support for all platforms supported in L4T R36.4.3.
 * **scarthgap-l4t-r35.x** - Current stable (LTS) branch with support for all platforms supported in L4T R35.6.2.
