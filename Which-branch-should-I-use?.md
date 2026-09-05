@@ -1,13 +1,13 @@
 The tegra-demo-distro branch setup generally mirrors branches from https://github.com/OE4T/meta-tegra, however not every branch
 supported in meta-tegra is also supported in tegra-demo-distro.  See [the meta-tegra documentation](https://oe4t.github.io/master/Which-branch-should-I-use.html) for information about which branches are supported. See also the [Yocto Project Releases](https://www.yoctoproject.org/development/releases/) page for information about the core branches we are tracking.
 
-Last update: 26 Aug 2026
+Last update: 05 Sep 2026
 
 # Currently Maintained Branches
 Refer to the branch descriptions in [here](https://oe4t.github.io/master/Which-branch-should-I-use.html) for details about L4T versions and MACHINE types supported.
 
-* **master** - never stable.  You probably don't want to use this one unless you know you want to work on the bleeding edge. L4T R39.2.0/JetPack 7.2.
-* **wrynose** - Current stable (LTS) branch. L4T R39.2.0/JetPack 7.2.
+* **master** - never stable.  You probably don't want to use this one unless you know you want to work on the bleeding edge. L4T R39.2.1/JetPack 7.2.1.
+* **wrynose** - Current stable (LTS) branch. L4T R39.2.1/JetPack 7.2.1.
 * **scarthgap** - Current stable (LTS) branch. L4T R36.5.2/JetPack 6.2.3.
 
 # Deprecated branches
